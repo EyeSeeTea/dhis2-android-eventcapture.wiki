@@ -199,9 +199,9 @@ Only upload the modified datavalues
 
 https://play.dhis2.org/android-previous1/api/events/SsLQnHOelRQ?fields=created,lastUpdated
 
-# Action
+# Actions
 
-# Swipe down
+# Swipe down or Sync button on settings
 
 
 https://play.dhis2.org/android-previous1/api/system/info/
