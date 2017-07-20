@@ -242,3 +242,17 @@ for each program and orgunit:
  https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]
 
 
+# Sync remotely remove events
+
+for each program and orgunit:
+
+Params
+
+Program: VBqh0ynB2wv
+
+orgUnit: DiszpKrYNg8
+
+ https://play.dhis2.org/android-previous1/api/events?program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&fields=[event]&skipPaging=true
+
+
+
