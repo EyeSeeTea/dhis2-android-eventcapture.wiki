@@ -116,6 +116,8 @@ organisation uid: DiszpKrYNg8
 
  https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]
 
+# Actions
+
 # Update event
 
 ---
@@ -198,8 +200,6 @@ Only upload the modified datavalues
 ---
 
 https://play.dhis2.org/android-previous1/api/events/SsLQnHOelRQ?fields=created,lastUpdated
-
-# Actions
 
 # Swipe down or Sync button on settings
 
