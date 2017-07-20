@@ -277,3 +277,135 @@ https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fiel
 for each program and orgunit:
 
 https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]&lastUpdated=2017-07-20T19:08:24.169Z
+
+
+# Post event clicking in the diskette.
+
+Method post.
+
+Url:  https://play.dhis2.org/android-previous1/api/events/
+
+Body:
+```
+{
+	"dataValues": [{
+		"value": "true",
+		"dataElement": "Ok9OQpitjQr",
+		"providedElsewhere": false,
+		"storedBy": "android"
+	}, {
+		"value": "[-122.0840,37.421998]",
+		"dataElement": "VPnhio6jQn1",
+		"providedElsewhere": false,
+		"storedBy": "android"
+	}, {
+		"value": "true",
+		"dataElement": "sWoqcoByYmD",
+		"providedElsewhere": false,
+		"storedBy": "android"
+	}, {
+		"value": "12",
+		"dataElement": "vANAXwtLwcT",
+		"providedElsewhere": false,
+		"storedBy": "android"
+	}],
+	"event": "z0PgbRhurgb",
+	"eventDate": "2017-07-20",
+	"orgUnit": "DiszpKrYNg8",
+	"program": "lxAQ7Zs9VYR",
+	"programStage": "dBwrot7S420",
+	"status": "ACTIVE",
+	"coordinate": {
+		"latitude": null,
+		"longitude": null
+	}
+}
+```
+
+https://play.dhis2.org/android-previous1/api/events/z0PgbRhurgb?fields=created,lastUpdated
+
+# Sync multiple events using swipe down.
+
+Method post
+
+Url: https://play.dhis2.org/android-previous1/api/events/
+
+Case with two events:
+body:
+
+```
+{
+	"events": [{
+		"dataValues": [{
+			"value": "[-122.0840,37.421998]",
+			"dataElement": "VPnhio6jQn1",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}, {
+			"value": "false",
+			"dataElement": "sWoqcoByYmD",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}, {
+			"value": "2",
+			"dataElement": "vANAXwtLwcT",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}],
+		"event": "eUduZYjthPE",
+		"eventDate": "2017-07-20",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "lxAQ7Zs9VYR",
+		"programStage": "dBwrot7S420",
+		"status": "ACTIVE",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}, {
+		"dataValues": [{
+			"value": "true",
+			"dataElement": "Ok9OQpitjQr",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}, {
+			"value": "[-122.0840,37.421998]",
+			"dataElement": "VPnhio6jQn1",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}, {
+			"value": "true",
+			"dataElement": "sWoqcoByYmD",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}, {
+			"value": "3",
+			"dataElement": "vANAXwtLwcT",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}],
+		"event": "ebS2GWmsC0X",
+		"eventDate": "2017-07-20",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "lxAQ7Zs9VYR",
+		"programStage": "dBwrot7S420",
+		"status": "ACTIVE",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}]
+}
+``` 
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+And continues with the manual sync:
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#swipe-continue-with-the-normal-pull)
+
+
+# Force close and open the app.
+
+Pull of events.
+
