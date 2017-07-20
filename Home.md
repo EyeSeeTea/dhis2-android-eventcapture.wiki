@@ -7,56 +7,56 @@ Here we will describe the API calls the app is doing against the server
   <dt>Login</dt>
   <dd>1. User login call.
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#login)
 
   </dd>
   <dd>2. Pull
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#pull-organisation-units-and-dataset-list)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#pull-metadata)
 
   </dd>
 </dl>
 
 <dl>
   <dt>Actions</dt>
-  <dd>* Open new dataset
+  <dd>* Update Event
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#open-new-dataset)
-
-</dd>
-  <dd>* Save and push dataset
-
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#save-and-push-dataset)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#update-event)
 
 </dd>
-</dd>
-  <dd>* First click or sync profile
+  <dd>* Swipe down or Sync button on settings
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#first-click-on-profile-or-click-on-profile-sync-button)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#swipe-down-or-sync-button-on-settings)
 
 </dd>
 </dd>
-  <dd>* Save profile
+  <dd>* Sync remotely remove events
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#save-profile)
-
-</dd>
-</dd>
-  <dd>* Sync dashboard
-
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#sync-dashboard)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#sync-remotely-remove-events)
 
 </dd>
 </dd>
-  <dd>* Reopen app
+  <dd>* Automatic sync repeteable (1 min, 15 min, 1 hour)
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#reopen-app)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#automatic-sync-repeteable-1-min-15-min-1-hour)
 
 </dd>
 </dd>
-  <dd>* Post offline datasets:
+  <dd>* Post event clicking in the diskette.
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#post-offline-datasets)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#post-event-clicking-in-the-diskette)
+
+</dd>
+</dd>
+  <dd>* Sync multiple events using swipe down.
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#sync-multiple-events-using-swipe-down)
+
+</dd>
+</dd>
+  <dd>* Force close and open the app.
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#force-close-and-open-the-app)
 
 </dd>
 </dl>
@@ -116,7 +116,9 @@ organisation uid: DiszpKrYNg8
 
  https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]
 
+
 # Actions
+
 
 # Update event
 
