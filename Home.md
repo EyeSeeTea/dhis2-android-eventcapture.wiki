@@ -254,5 +254,26 @@ orgUnit: DiszpKrYNg8
 
  https://play.dhis2.org/android-previous1/api/events?program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&fields=[event]&skipPaging=true
 
+# Automatic sync repeteable (1 min, 15 min, 1 hour)
 
+https://play.dhis2.org/android-previous1/api/system/info/
 
+https://play.dhis2.org/android-previous1/api/programs/uy2gU8kT1jF?fields=*,trackedEntity[*],programIndicators[*],programStages[*,!dataEntryForm,program[id],programIndicators[*],programStageSections[*,programStageDataElements[*,programStage[id],dataElement[*,id,attributeValues[*,attribute[*]],optionSet[id]]],programIndicators[*]],programStageDataElements[*,programStage[id],dataElement[*,optionSet[id]]]],programTrackedEntityAttributes[*,trackedEntityAttribute[*]],!organisationUnits&filter=lastUpdated:gt:2017-07-20T19:02:49.337Z
+
+ https://play.dhis2.org/android-previous1/api/optionSets?paging=false&fields=*,options[*]&filter=lastUpdated:gt:2017-07-20T19:02:49.337Z
+
+https://play.dhis2.org/android-previous1/api/constants?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T19:02:49.337Z
+
+https://play.dhis2.org/android-previous1/api/programRules?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T19:02:49.337Z
+
+ https://play.dhis2.org/android-previous1/api/programRuleVariables?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T19:02:49.337Z
+
+https://play.dhis2.org/android-previous1/api/programRuleActions?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T19:02:49.337Z
+
+https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T19:02:49.337Z
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+for each program and orgunit:
+
+https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]&lastUpdated=2017-07-20T19:08:24.169Z
