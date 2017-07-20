@@ -404,10 +404,14 @@ body:
 
 And continues with the manual sync:
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-datacapture/wiki#swipe-continue-with-the-normal-pull)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#swipe-down-or-sync-button-on-settings)
 
 
 # Force close and open the app.
 
-Pull of events.
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+for each program and orgunit:
+
+https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]
 
