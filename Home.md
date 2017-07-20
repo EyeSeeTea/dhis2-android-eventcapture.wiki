@@ -89,3 +89,156 @@ program uid: q04UBOqq3rp
 ---
 
 https://play.dhis2.org/android-previous1/api/optionSets.json?fields=*,options[*]
+
+ https://play.dhis2.org/android-previous1/api/constants?paging=false&fields=[:all]
+
+ https://play.dhis2.org/android-previous1/api/programRules?paging=false&fields=[:all]
+
+ https://play.dhis2.org/android-previous1/api/programRuleVariables?paging=false&fields=[:all]
+
+https://play.dhis2.org/android-previous1/api/programRuleActions?paging=false&fields=[:all]
+
+ https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fields=[:all]
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+---
+
+Pull of events:
+
+for each program and orgunit
+
+Params: 
+
+program uid: VBqh0ynB2wv
+
+organisation uid: DiszpKrYNg8
+
+ https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]
+
+# Update event
+
+---
+
+Method PUT
+
+Url: https://play.dhis2.org/android-previous1/api/events/SsLQnHOelRQ
+
+Body (Example without changes):
+```
+{
+	"created": "2017-07-20T17:42:11.635",
+	"lastUpdated": "2017-07-20T17:42:11.635",
+	"dataValues": [],
+	"dueDate": "2017-07-20T17:42:11.600",
+	"event": "SsLQnHOelRQ",
+	"eventDate": "2017-07-20T00:00:00.000",
+	"orgUnit": "DiszpKrYNg8",
+	"program": "lxAQ7Zs9VYR",
+	"programStage": "dBwrot7S420",
+	"status": "ACTIVE",
+	"coordinate": {
+		"latitude": 0.0,
+		"longitude": 0.0
+	}
+}
+```
+
+Body (Example with changes):
+
+```
+{
+	"created": "2017-04-24T14:03:08.933",
+	"lastUpdated": "2017-04-24T14:03:08.933",
+	"dataValues": [{
+		"value": "15-19 years",
+		"dataElement": "Dv7iIitX44Y",
+		"providedElsewhere": false,
+		"storedBy": "system"
+	}, {
+		"value": "Primary school",
+		"dataElement": "DvrjjquRrvF",
+		"providedElsewhere": false,
+		"storedBy": "system"
+	}, {
+		"value": "Informal",
+		"dataElement": "UuL3eX8KJHY",
+		"providedElsewhere": false,
+		"storedBy": "system"
+	}, {
+		"value": "HIV prevention",
+		"dataElement": "deQEw93Vr4j",
+		"providedElsewhere": false,
+		"storedBy": "system"
+	}, {
+		"value": "Malaria preventation",
+		"dataElement": "f3Rn9XPEQuv",
+		"providedElsewhere": false,
+		"storedBy": "system"
+	}, {
+		"value": "123",
+		"dataElement": "lsJCUffec9h",
+		"providedElsewhere": false,
+		"storedBy": "system"
+	}],
+	"event": "xmqrawVQZez",
+	"eventDate": "2017-04-07T00:00:00.000",
+	"orgUnit": "DiszpKrYNg8",
+	"program": "q04UBOqq3rp",
+	"programStage": "pSllsjpfLH2",
+	"status": "ACTIVE",
+	"coordinate": {
+		"latitude": 8.4549686,
+		"longitude": -11.88074
+	}
+}
+```
+Only upload the modified datavalues
+
+---
+
+https://play.dhis2.org/android-previous1/api/events/SsLQnHOelRQ?fields=created,lastUpdated
+
+# Action
+
+# Swipe down
+
+
+https://play.dhis2.org/android-previous1/api/system/info/
+
+
+ https://play.dhis2.org/android-previous1/api/me?fields=organisationUnits[id,displayName,programs[id]],userCredentials[userRoles[programs[id]]]
+
+---
+
+- For each program:
+
+params:
+
+program uid: q04UBOqq3rp
+
+ https://play.dhis2.org/android-previous1/api/programs/q04UBOqq3rp?fields=*,trackedEntity[*],programIndicators[*],programStages[*,!dataEntryForm,program[id],programIndicators[*],programStageSections[*,programStageDataElements[*,programStage[id],dataElement[*,id,attributeValues[*,attribute[*]],optionSet[id]]],programIndicators[*]],programStageDataElements[*,programStage[id],dataElement[*,optionSet[id]]]],programTrackedEntityAttributes[*,trackedEntityAttribute[*]],!organisationUnits
+
+
+---
+The value "2017-07-20T18:21:45.924Z" is the last updated date.
+
+ https://play.dhis2.org/android-previous1/api/optionSets?paging=false&fields=*,options[*]&filter=lastUpdated:gt:2017-07-20T18:21:45.924Z
+
+ https://play.dhis2.org/android-previous1/api/constants?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T18:21:45.924Z
+
+ https://play.dhis2.org/android-previous1/api/programRules?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T18:21:45.924Z
+
+ https://play.dhis2.org/android-previous1/api/programRuleVariables?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T18:21:45.924Z
+
+ https://play.dhis2.org/android-previous1/api/programRuleActions?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T18:21:45.924Z
+
+ https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T18:21:45.924Z
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+for each program and orgunit:
+
+ https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]
+
+
