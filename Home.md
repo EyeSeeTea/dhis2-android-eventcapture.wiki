@@ -59,6 +59,12 @@ Here we will describe the API calls the app is doing against the server
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#force-close-and-open-the-app)
 
 </dd>
+</dd>
+  <dd>* Remove event
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#remove-event)
+
+</dd>
 </dl>
 
 
@@ -414,4 +420,6 @@ And continues with the manual sync:
 for each program and orgunit:
 
 https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]
+
+# Remove event
 
