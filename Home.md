@@ -211,6 +211,16 @@ https://play.dhis2.org/android-previous1/api/events/SsLQnHOelRQ?fields=created,l
 
 # Swipe down or Sync button on settings
 
+If the user have some locally deleted event:
+
+for each locally deleted event
+---
+
+Method Delete
+
+Url: https://play.dhis2.org/android-previous1/api/events/onXW2DQHRGS
+
+---
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
@@ -421,5 +431,4 @@ for each program and orgunit:
 
 https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]
 
-# Remove event
 
