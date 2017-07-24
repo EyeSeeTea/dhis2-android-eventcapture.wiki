@@ -85,9 +85,7 @@ https://play.dhis2.org/android-previous1/api/system/info/
 
 - For each program:
 
-params:
-
-program uid: q04UBOqq3rp
+Example program uid: q04UBOqq3rp
 
  https://play.dhis2.org/android-previous1/api/programs/q04UBOqq3rp?fields=*,trackedEntity[*],programIndicators[*],programStages[*,!dataEntryForm,program[id],programIndicators[*],programStageSections[*,programStageDataElements[*,programStage[id],dataElement[*,id,attributeValues[*,attribute[*]],optionSet[id]]],programIndicators[*]],programStageDataElements[*,programStage[id],dataElement[*,optionSet[id]]]],programTrackedEntityAttributes[*,trackedEntityAttribute[*]],!organisationUnits
 
@@ -112,13 +110,11 @@ https://play.dhis2.org/android-previous1/api/programRuleActions?paging=false&fie
 
 Pull of events:
 
-for each program and orgunit
+for each program and orgunit 
 
-Params: 
+Example program uid: VBqh0ynB2wv
 
-program uid: VBqh0ynB2wv
-
-organisation uid: DiszpKrYNg8
+Example organisation uid: DiszpKrYNg8
 
  https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]
 
@@ -231,9 +227,7 @@ https://play.dhis2.org/android-previous1/api/system/info/
 
 - For each program:
 
-params:
-
-program uid: q04UBOqq3rp
+Example program uid: q04UBOqq3rp
 
  https://play.dhis2.org/android-previous1/api/programs/q04UBOqq3rp?fields=*,trackedEntity[*],programIndicators[*],programStages[*,!dataEntryForm,program[id],programIndicators[*],programStageSections[*,programStageDataElements[*,programStage[id],dataElement[*,id,attributeValues[*,attribute[*]],optionSet[id]]],programIndicators[*]],programStageDataElements[*,programStage[id],dataElement[*,optionSet[id]]]],programTrackedEntityAttributes[*,trackedEntityAttribute[*]],!organisationUnits
 
@@ -264,17 +258,17 @@ for each program and orgunit:
 
 for each program and orgunit:
 
-Params
+Example Program: VBqh0ynB2wv
 
-Program: VBqh0ynB2wv
-
-orgUnit: DiszpKrYNg8
+Example orgUnit: DiszpKrYNg8
 
  https://play.dhis2.org/android-previous1/api/events?program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&fields=[event]&skipPaging=true
 
 # Automatic sync repeteable (1 min, 15 min, 1 hour)
 
 https://play.dhis2.org/android-previous1/api/system/info/
+ 
+Example last updated: 2017-07-20T19:02:49.337Z
 
 https://play.dhis2.org/android-previous1/api/programs/uy2gU8kT1jF?fields=*,trackedEntity[*],programIndicators[*],programStages[*,!dataEntryForm,program[id],programIndicators[*],programStageSections[*,programStageDataElements[*,programStage[id],dataElement[*,id,attributeValues[*,attribute[*]],optionSet[id]]],programIndicators[*]],programStageDataElements[*,programStage[id],dataElement[*,optionSet[id]]]],programTrackedEntityAttributes[*,trackedEntityAttribute[*]],!organisationUnits&filter=lastUpdated:gt:2017-07-20T19:02:49.337Z
 
@@ -293,6 +287,8 @@ https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fiel
  https://play.dhis2.org/android-previous1/api/system/info/
 
 for each program and orgunit:
+
+Example last updated: 2017-07-20T19:08:24.169Z
 
 https://play.dhis2.org/android-previous1/api/events?page=0&program=VBqh0ynB2wv&orgUnit=DiszpKrYNg8&pageSize=50&fields=[:all]&lastUpdated=2017-07-20T19:08:24.169Z
 
