@@ -7,7 +7,7 @@ Here we will describe the API calls the app is doing against the server
   <dt>Login</dt>
   <dd>1. User login call.
 
-  Blocking level: Priority Low, User is blocked as expected, Fast.
+  Blocking level: Priority Low, but user is totally blocked as expected, Fast.
   
   - The user needs the server response to login again if the credentials was wrong, or to continue with the next step(pull) before use the app.
 
@@ -16,7 +16,7 @@ Here we will describe the API calls the app is doing against the server
   </dd>
   <dd>2. Pull
 
-  Blocking level: Priority Low, User is blocked as expected, Slowest.
+  Blocking level: Priority Low but user is blocked as expected, Slowest.
   
   -its the first action after login and is treated with a progress fragment. The user needs to wait to use the application, but it is expected)
 
