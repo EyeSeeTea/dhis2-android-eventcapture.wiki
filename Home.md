@@ -7,18 +7,21 @@ Here we will describe the API calls the app is doing against the server
   <dt>Login</dt>
   <dd>1. User login call.
 
+
   Blocking level: Priority Low, but user is totally blocked as expected, Fast.
   
   - The user needs the server response to login again if the credentials was wrong, or to continue with the next step(pull) before use the app.
+
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#login)
 
   </dd>
   <dd>2. Pull
 
+
   Blocking level: Priority Low but user is blocked as expected, Slowest.
   
-  -its the first action after login and is treated with a progress fragment. The user needs to wait to use the application, but it is expected)
+  - its the first action after login and is treated with a progress fragment. The user needs to wait to use the application, but it is expected)
 
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#pull-metadata)
@@ -30,21 +33,26 @@ Here we will describe the API calls the app is doing against the server
   <dt>Actions</dt>
   <dd>* Update Event
 
+
   Blocking level: None. Fast.
+
   - The update is in background and the app works 100%
+
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#update-event)
 
 </dd>
   <dd>* Swipe down or Sync button on settings
 
+
   Blocking level: Low. Slow
 
- -In the case of the capture fragment, the application does not show any event from the server for the selected program 
+ - In the case of the capture fragment, the application does not show any event from the server for the selected program 
  until this action ends, but the user can use the application
 
- -In the case of the settings fragment, the application displays a progress message and a progress bar, and the sync and 
+ - In the case of the settings fragment, the application displays a progress message and a progress bar, and the sync and 
  logout buttons are blocked until the action ends.
+
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#swipe-down-or-sync-button-on-settings)
 
@@ -52,9 +60,10 @@ Here we will describe the API calls the app is doing against the server
 </dd>
   <dd>* Sync remotely remove events
 
+
   Blocking level: Low. Very fast.
 
- -In the case of the settings fragment, the application displays a progress message and a progress bar, and the sync and 
+ - In the case of the settings fragment, the application displays a progress message and a progress bar, and the sync and 
  logout buttons are blocked until the action ends.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#sync-remotely-remove-events)
@@ -71,14 +80,18 @@ Here we will describe the API calls the app is doing against the server
 </dd>
   <dd>* Post event clicking in the diskette.
 
+
   Blocking level: None. Fast.
+
   - The update is in background and the app works 100%
+
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#post-event-clicking-in-the-diskette)
 
 </dd>
 </dd>
   <dd>* Sync multiple events using swipe down.
+
 
   Blocking level: None. Fast.
   - The update is in background and the app works 100%
@@ -89,8 +102,11 @@ Here we will describe the API calls the app is doing against the server
 </dd>
   <dd>* Force close and open the app.
 
+
   Blocking level: None. Fast.
+
   - The update is in background and the app works 100%
+
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#force-close-and-open-the-app)
 
@@ -98,8 +114,11 @@ Here we will describe the API calls the app is doing against the server
 </dd>
   <dd>* Remove event
 
+
   Blocking level: None. Fast.
+
   - The update is in background and the app works 100%
+
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#remove-event)
 
