@@ -22,7 +22,21 @@ Here we will describe the API calls the app is doing against the server
   Blocking level: Priority Low but user is blocked as expected, Slowest.
   
   - its the first action after login and is treated with a progress fragment. The user needs to wait to use the application, but it is expected)
+  - Using a very bad conection(GSM+Poor) the app was blocked with the follow exception:
 
+`
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.controllers.metadata.MetaDataController.updateProgram(MetaDataController.java:751)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.controllers.metadata.MetaDataController.getProgramDataFromServer(MetaDataController.java:731)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.controllers.metadata.MetaDataController.updateMetaDataItems(MetaDataController.java:644)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.controllers.metadata.MetaDataController.loadMetaData(MetaDataController.java:622)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.controllers.LoadingController.loadMetaData(LoadingController.java:127)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.controllers.LoadingController.loadInitialData(LoadingController.java:107)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.controllers.DhisService$11.execute(DhisService.java:210)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.job.NetworkJob.inBackground(NetworkJob.java:51)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.job.NetworkJob.inBackground(NetworkJob.java:38)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.job.Job.doInBackground(Job.java:60)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at org.hisp.dhis.android.sdk.job.Job.doInBackground(Job.java:36)
+03-19 05:32:19.455 4126-4203/org.hisp.dhis.android.eventcapture_dev W/System.err:     at android.os.AsyncTask$2.call(AsyncTask.java:333)`
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-eventcapture/wiki#pull-metadata)
 
